@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ApexDigital — Full-Cycle Digital Agency in Almaty</title>
+  <meta name="description" content="ApexDigital helps businesses scale through high-converting web development, targeted advertising, and SEO analytics. Explore our proven client cases." />
+  <meta property="og:title" content="ApexDigital — Full-Cycle Digital Agency" />
+  <meta property="og:description" content="Web development, SMM & SEO with measurable ROI. Check our real business cases." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f4f6f9;
+      --text: #111827;
+      --muted: #4b5563;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --surface: #1e293b;
+        --text: #f8fafc;
+        --muted: #cbd5e1;
+        --primary: #3b82f6;
+        --primary-hover: #60a5fa;
+        --border: #334155;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0;
+      position: sticky;
+      top: 0;
+      background: var(--bg);
+      z-index: 10;
+    }
+    .nav-wrap { display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 1.4rem; font-weight: 800; color: var(--primary); text-decoration: none; }
+    nav ul { display: flex; gap: 24px; list-style: none; }
+    nav a { color: var(--text); text-decoration: none; font-weight: 500; }
+    nav a:hover { color: var(--primary); }
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+      padding: 64px 0;
+    }
+    .hero h1 { font-size: 2.6rem; line-height: 1.2; margin-bottom: 16px; }
+    .hero p { font-size: 1.1rem; color: var(--muted); max-width: 65ch; margin-bottom: 24px; }
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #ffffff;
+      padding: 14px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+    }
+    .btn:hover { background: var(--primary-hover); }
+    .hero img, .case-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      object-fit: cover;
+      aspect-ratio: 16 / 10;
+      background: var(--surface);
+    }
+    section { padding: 56px 0; }
+    h2 { font-size: 2rem; margin-bottom: 12px; }
+    .section-sub { color: var(--muted); max-width: 65ch; margin-bottom: 32px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+    .card {
+      background: var(--surface);
+      padding: 24px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .card h3 { font-size: 1.25rem; margin-bottom: 8px; }
+    .case-card img { margin-bottom: 16px; }
+    .metric {
+      display: inline-block;
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 12px;
+    }
+    .form-box {
+      max-width: 560px;
+      margin: 0 auto;
+      background: var(--surface);
+      padding: 32px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .form-group { margin-bottom: 16px; }
+    label { display: block; font-weight: 600; margin-bottom: 6px; }
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 1rem;
+    }
+    .privacy-note { font-size: 0.85rem; color: var(--muted); margin: 12px 0 18px; }
+    .hp-field { display: none; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    @media (max-width: 768px) {
+      .hero, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 2rem; }
+      nav ul { gap: 14px; font-size: 0.95rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="logo">ApexDigital</a>
+      <nav aria-label="Primary navigation">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#cases">Cases</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div>
+        <h1>Digital Growth &amp; Performance Agency</h1>
+        <p>We build fast websites, run data-driven advertising campaigns, and turn traffic into measurable revenue for ambitious brands.</p>
+        <a href="#contact" class="btn">Request a Free Audit</a>
+      </div>
+      <div>
+        <img src="hero.webp" alt="ApexDigital team collaborating on digital strategy in a modern office" width="600" height="375" />
+      </div>
+    </section>
+
+    <section id="services" class="container">
+      <h2>Our Core Services</h2>
+      <p class="section-sub">End-to-end digital solutions focused on conversion rate optimization and clear return on investment.</p>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Web Development</h3>
+          <p>Responsive, accessible, and SEO-ready websites engineered for high Core Web Vitals scores.</p>
+        </article>
+        <article class="card">
+          <h3>Performance Marketing</h3>
+          <p>Targeted Google Ads and social campaigns optimized for lower customer acquisition costs.</p>
+        </article>
+        <article class="card">
+          <h3>SEO &amp; Analytics</h3>
+          <p>Technical search optimization, semantic structure, and end-to-end conversion tracking.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="cases" class="container">
+      <h2>Proven Client Cases &amp; Results</h2>
+      <p class="section-sub">Real business outcomes achieved for our partners over the last 12 months.</p>
+      <div class="grid-2">
+        <article class="card case-card">
+          <img src="case1.webp" alt="Analytics dashboard showing e-commerce sales growth" width="520" height="325" />
+          <span class="metric">+165% Online Sales · 3.8x ROAS</span>
+          <h3>Case 1: NomadWear E-Commerce Redesign</h3>
+          <p>Redesigned product pages, optimized checkout speed by 62%, and launched targeted retargeting campaigns. Revenue grew by 165% within 90 days.</p>
+        </article>
+        <article class="card case-card">
+          <img src="case2.webp" alt="Mobile interface of FinTech application with active user metrics" width="520" height="325" />
+          <span class="metric">+48,000 Active Users · -41% CPA</span>
+          <h3>Case 2: SteppePay Mobile App Launch</h3>
+          <p>Built a high-converting landing page and multi-channel acquisition funnel, reducing cost per install by 41% and bringing 48,000 verified users.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container">
+      <div class="form-box">
+        <h2>Start Your Project</h2>
+        <p class="section-sub">Leave your details and our strategist will send a custom growth plan within 24 hours.</p>
+        <form id="leadForm" onsubmit="event.preventDefault(); document.getElementById('formStatus').textContent='Thank you! Your request has been securely transmitted.'; this.reset();">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required placeholder="Adilet Seitkali" />
+          </div>
+          <div class="form-group">
+            <label for="email">Work Email</label>
+            <input type="email" id="email" name="email" required placeholder="name@company.kz" />
+          </div>
+          <div class="hp-field">
+            <label for="website">Leave empty</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+          </div>
+          <p class="privacy-note">By submitting this form, you agree that your name and email are collected solely to respond to your inquiry in accordance with the Law of the Republic of Kazakhstan on Personal Data Protection.</p>
+          <button type="submit" class="btn">Send Request</button>
+          <p id="formStatus" role="status" style="margin-top:12px; font-weight:600; color:var(--primary);"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 ApexDigital Agency · Almaty, Kazakhstan · HTTPS Secured</p>
+    </div>
+  </footer>
+</body>
+</html>
